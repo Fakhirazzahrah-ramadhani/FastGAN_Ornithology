@@ -23,6 +23,10 @@ Implementation of FastGAN for generating synthetic bird images in the ornitholog
 * Inception Score (IS)
 
 ## Results
+<img width="1186" height="499" alt="perbandingan terbaik fid" src="https://github.com/user-attachments/assets/9cfb3b6c-9cc3-4c97-b2e6-f2cb902dfcf6" />
+Overview Best FID
+<img width="1186" height="499" alt="perbandingan-terbaik" src="https://github.com/user-attachments/assets/27c4d18b-67d4-42ef-ac1a-a6d7ba980368" />
+Overview Best IS
 
 | Dataset Size | Best FID | Best IS     |
 | ------------ | -------- | ----------- |
